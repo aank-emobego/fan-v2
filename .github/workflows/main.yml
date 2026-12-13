@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Buka zip proyek
-        run: unzip -q FanRemote-src-v2.zip
+        run: unzip -q Fan-v2.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
